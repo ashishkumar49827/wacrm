@@ -26,4 +26,5 @@ jobs:
           build-args: |
             NEXT_PUBLIC_SUPABASE_URL=https://tduqbnpielnpkekehxjl.supabase.co
             NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRkdXFibnBpZWxucGtla2VoeGpsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY0NzY5NzAsImV4cCI6MjExMjA1Mjk3MH0.8C6Bv0jJQakSAiACxAWSGu29r3bBZsZWk2RFoUfqIb0
+            NEXT_PUBLIC_SITE_URL=https://wacrm-l5x5.onrender.com
             NEXT_PUBLIC_APP_LOCALE=en
