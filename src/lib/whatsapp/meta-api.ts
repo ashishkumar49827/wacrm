@@ -15,7 +15,9 @@ import { getT } from '@/lib/i18n/translate'
 const ti = getT('Validation.interactive')
 
 const META_API_VERSION = 'v21.0'
-const META_API_BASE = `https://graph.facebook.com/${META_API_VERSION}`
+// Set META_API_BASE_URL (e.g. https://my-bridge.example.com) to point the app at the
+// Baileys bridge in /bridge instead of Meta's Graph API.
+const META_API_BASE = `${(process.env.META_API_BASE_URL || 'https://graph.facebook.com').replace(/\/+$/, '')}/${META_API_VERSION}`
 
 export interface MetaSendResult {
   messageId: string
